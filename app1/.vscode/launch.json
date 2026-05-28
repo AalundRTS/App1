@@ -10,6 +10,36 @@
       "port": 7049,
       "tenant": "default",
       "authentication": "UserPassword"
+    },
+    {
+      "type": "al",
+      "request": "launch",
+      "name": "Local Sandbox (bcserver)",
+      "server": "http://bcserver",
+      "serverInstance": "BC",
+      "port": 7049,
+      "tenant": "default",
+      "authentication": "UserPassword"
+    },
+    {
+      "type": "al",
+      "request": "launch",
+      "name": "Local Sandbox (lscserver)",
+      "server": "http://lscserver",
+      "serverInstance": "BC",
+      "port": 7049,
+      "tenant": "default",
+      "authentication": "UserPassword"
+    },
+    {
+      "type": "al",
+      "request": "launch",
+      "name": "Local Sandbox (ls15g)",
+      "server": "http://ls15g",
+      "serverInstance": "BC",
+      "port": 7049,
+      "tenant": "default",
+      "authentication": "UserPassword"
     }
   ]
 }

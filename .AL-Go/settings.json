@@ -3,5 +3,11 @@
   "country": "us",
   "appFolders": [],
   "testFolders": [],
-  "bcptTestFolders": []
+  "bcptTestFolders": [],
+  "memoryLimit": "15G",
+  "InstallApps": [
+      "App1.Test\\.alPackages\\LS Retail_LS Central Autotests_28.0.0.1608.app",
+      "App1.Test\\.alPackages\\LS Retail_LS Central System App_28.0.0.1608_runtime.app",
+      "App1.Test\\.alPackages\\LS Retail_LS Central_28.0.0.1608.app"
+  ]
 }

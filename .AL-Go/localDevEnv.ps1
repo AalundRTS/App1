@@ -81,7 +81,7 @@
 .EXAMPLE
     # Programmatic setup with credentials and custom settings
     $Username = "SUPER"
-    $Password = "<some password>"
+    $Password = "Yes.I,Know"
     $cred = New-Object System.Management.Automation.PSCredential ($Username, (ConvertTo-SecureString $Password -AsPlainText -Force))
     $containerName = "bcserver"
     $settings = '{"artifact": "////nextminor"}'
@@ -106,12 +106,17 @@ Param(
     [ValidateSet("UserPassword", "Windows")]
     [string] $auth = "",
     [pscredential] $credential = $null,
-    [string] $licenseFileUrl = "",
+    [string] $licenseFileUrl = ".AL-Go\7554642.bclicense",
     [switch] $fromVSCode,
     [switch] $accept_insiderEula,
     [switch] $clean,
     [string] $customSettings = ""
 )
+
+# Require administrator privileges
+#if (-not ([Security.Principal.WindowsPrincipal] [Security.Principal.WindowsIdentity]::GetCurrent()).IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) {
+#    throw "This script requires administrator privileges. Please restart VS Code (or your terminal) as Administrator and try again."
+#}
 
 $errorActionPreference = "Stop"; $ProgressPreference = "SilentlyContinue"; Set-StrictMode -Version 2.0
 
